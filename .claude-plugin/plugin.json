@@ -1,0 +1,9 @@
+{
+  "name": "flowmance-skills",
+  "description": "Five Flowmance agent skills: add sections through the Flowmance MCP with fonts and motion, paste into Webflow or Framer and keep the motion, rebrand a template, pick a template, and turn Webflow interactions into GSAP.",
+  "version": "1.0.0",
+  "author": { "name": "Flowmance", "url": "https://www.flowmance.com" },
+  "homepage": "https://www.flowmance.com/skills",
+  "repository": "https://github.com/Flowmance/skills",
+  "license": "MIT"
+}

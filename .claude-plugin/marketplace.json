@@ -1,0 +1,11 @@
+{
+  "name": "flowmance",
+  "owner": { "name": "Flowmance", "url": "https://www.flowmance.com" },
+  "plugins": [
+    {
+      "name": "flowmance-skills",
+      "source": "./",
+      "description": "Five Flowmance agent skills for sections, templates, Webflow, Framer and GSAP."
+    }
+  ]
+}
